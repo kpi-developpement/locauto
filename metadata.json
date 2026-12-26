@@ -1,0 +1,6 @@
+{
+  "name": "LocAuto",
+  "description": "Gestion de location de voitures : calendrier interactif, suivi de flotte, clients, vidanges et estimations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
